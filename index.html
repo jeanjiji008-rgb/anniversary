@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy 2nd Anniversary</title>
+  <link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- หน้าแรก: กล่องของขวัญ -->
+  <main id="start-page">
+    <h1>2ปีแล่ววว</h1>
+    <p id="hint">มีอะไรให้ดู กดๆ</p>
+
+    <button id="gift" aria-label="กล่องของขวัญ">
+      <span class="base"></span>
+      <span class="lid"><span class="bow"></span></span>
+    </button>
+  </main>
+
+  <!-- หน้ารูปภาพ (ทำในขั้นต่อไป) -->
+    <section id="album" class="hidden">
+    <h2>รุปภาพพ</h2>
+
+    <div class="album-layout">
+      <div id="left" class="side"></div>
+
+      <div class="center">
+        <div id="card">
+          <div class="card-inner">
+            <div class="face front">
+              <img id="photo" alt="รูปของเรา">
+              <p>กดดููู</p>
+            </div>
+            <div class="face back">
+              <p id="message"></p>
+            </div>
+          </div>
+        </div>
+        <button id="next" class="btn hidden">ไปต่ออ</button>
+      </div>
+
+      <div id="right" class="side"></div>
+    </div>
+  </section>
+    <section id="letter-page" class="hidden">
+    <div id="envelope-area">
+      <h2>มีอะไรให้อ่านน</h2>
+      <button id="envelope" aria-label="เปิดจดหมาย">
+        <span class="flap"></span>
+        <span class="seal">💙</span>
+      </button>
+      <p>แตะเพื่อเปิด</p>
+    </div>
+
+    <div id="paper" class="hidden">
+      <h3>หวัดดีจ่ะ</h3>
+      <p>2ปีแล้วนะคุนน อยู่กันมานานนมากกก เราขอท่ดนะคุนอันนี้ไม่รุ้มักง่ายมั้ยแต่เราให้ Ai ช่วยโค้ดให้้ แต่เว็บนี้เป็นของคุนคนเดียวเลยนะะะ</p>
+      <p>นั่นแหละ อยู่กับมาสองปีรักคุนมากๆๆๆ เราอาจจะเหมือนไม่ค่อยสนใจคุนแต่เรารักคุนมากจิงๆนะะะ ขอท่ดดที่ทำให้คุนไม่พอใจอยู่บ่อยๆ ขอบคุนคุนที่ทนอยู่กับเราได้ถึงขนานนี้นะะะ</p>
+      <p>เราเขียนไม่ค่อยเก่งน่ะไม่รุ้จะเขียนอะไรดี แต่รักคุนมากเลยนะขอบคุนที่เลี้ยงเราบ่อยๆด้วยยย เราไม่ค่อยได้เลี้ยงอะไรคุนเลยยย เราชอบกอดคุนมากกก ชอบจุ้บด้วยจ่ะ มาจุ้บกันบ่อยๆนะะ</p>
+      <p>จบละ เราอาจจะเบลอๆพูดวนไปวนมาหน่อยย แต่รักคุนนะะ</p>
+      <p style="text-align:right">จากอัยหมุของคุน</p>
+    </div>
+  </section>
+  <!-- เพลง -->
+  <iframe class="music"
+    src="https://open.spotify.com/embed/track/0vhuUxZ2J94B1Fcv9jI7UL"
+    height="80"
+    allow="autoplay; encrypted-media"></iframe>
+
+  <script src="script.js"></script>
+</body>
+</html>
